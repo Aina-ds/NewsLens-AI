@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Dataset
+data/*
+!data/README.md
+
+# Trained models
+models/*
+!models/README.md
+
+# Results
+results/*
+!results/README.md
+
+# System files
+.DS_Store
+Thumbs.db
